@@ -1,0 +1,27 @@
+# OpsMind AI - Docker Compose Configuration
+# Uncomment and configure services as each module is implemented.
+
+# services:
+#   backend:
+#     build: ./backend
+#     container_name: opsmind-backend
+#     env_file:
+#       - .env
+#     ports:
+#       - "8000:8000"
+#     networks:
+#       - opsmind-net
+#
+#   frontend:
+#     build: ./frontend
+#     container_name: opsmind-frontend
+#     ports:
+#       - "3000:3000"
+#     depends_on:
+#       - backend
+#     networks:
+#       - opsmind-net
+#
+# networks:
+#   opsmind-net:
+#     driver: bridge
